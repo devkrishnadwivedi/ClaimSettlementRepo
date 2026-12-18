@@ -1,6 +1,5 @@
 # Claim Settlement API: Controller-based .NET 8 solution
 
-The original Minimal API `MapPost` endpoint has been replaced by `Controllers/ClaimSettlementController.cs` using `[ApiController]`, `[HttpPost]` and `[Route("claim-settlement")]`. `Program.cs` registers `AddControllers()` and `MapControllers()`; no duplicate `MapPost` route exists. The request and response contract and settlement rules remain unchanged.
 
 ## Projects
 - `src/ClaimSettlement.Api`: controller, service, pure evaluator, HTTP policy gateway, in-memory recorder.
